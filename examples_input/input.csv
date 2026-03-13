@@ -1,0 +1,2 @@
+sample_id,img_directory,parameter_file,conversion
+TEST, ,input/params_csv/params_TEST.csv,input_conversion.csv
